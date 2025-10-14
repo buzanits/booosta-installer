@@ -15,9 +15,10 @@ Up to version 3 Booosta was available at Sourceforge: https://sourceforge.net/pr
 - mysqli PHP module
 - Use of .htaccess must be enabled in Webserver  
   In Apache config use something like `AllowOverride all`
+- Enable apache module `rewrite`
 
 ### Install your Booosta App
-- If you want to use a Mysql or MariaDB database set it up togehter with a user that can access it.
+- If you want to use a Mysql or MariaDB database set it up together with a user that can access it.
 ```
 #> composer create-project booosta/installer mycoolproject
 #> cd mycoolproject
